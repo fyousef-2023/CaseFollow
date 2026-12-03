@@ -206,7 +206,6 @@ h1, h2, h3, .nav-tab, .section-title, .reason-main { font-family: 'Cairo', 'IBM 
   white-space: nowrap;
 }
 .status-badge.new      { background: var(--green-l); color: var(--green); }
-.status-badge.open     { background: var(--pur-l);   color: var(--purple); }
 .status-badge.progress { background: var(--blue-l);  color: var(--blue); }
 .status-badge.pending  { background: var(--amber-l); color: #8a5a00; }
 .status-badge.resolved { background: var(--teal-l);  color: var(--teal-d); }
@@ -449,7 +448,6 @@ figcaption { font-size: 12.5px; color: var(--muted); margin-top: 6px; text-align
     <div class="flow">
       <span class="status-badge new">New</span><span class="arrow">←</span>
       <span class="status-badge progress">In Progress</span><span class="arrow">/</span>
-      <span class="status-badge open">Open</span><span class="arrow">/</span>
       <span class="status-badge pending">Pending</span><span class="arrow">←</span>
       <span class="status-badge resolved">Resolved</span><span class="arrow">أو</span>
       <span class="status-badge cnr">Closed No Response</span>
@@ -465,27 +463,19 @@ figcaption { font-size: 12.5px; color: var(--muted); margin-top: 6px; text-align
       <div class="st-head"><span class="status-badge new">New</span> تذكرة جديدة أُسندت لك</div>
       <div class="st-body">
         <div class="st-row"><span class="k">المطلوب</span><span class="v">تواصل مع العميل في أقرب وقت ممكن، وافهم الطلب وراجع سياق حسابه قبل الاتصال.</span></div>
-        <div class="st-row"><span class="k">تنقلها إلى</span><span class="v"><b>In Progress</b> عند بدء المعالجة · <b>Open</b> إذا كان الحل عند قسم آخر · <b>Pending</b> إذا لم يرد العميل · <b>Cancel</b> إذا كانت مرفوعة خطأ أو لا تخص الفريق.</span></div>
+        <div class="st-row"><span class="k">تنقلها إلى</span><span class="v"><b>In Progress</b> عند بدء المعالجة · <b>Pending</b> إذا لم يرد العميل · <b>Cancel</b> إذا كانت مرفوعة خطأ أو لا تخص الفريق.</span></div>
       </div>
     </div>
 
     <div class="st-card">
       <div class="st-head"><span class="status-badge progress">In Progress</span> تحت الإجراء</div>
       <div class="st-body">
-        <div class="st-row"><span class="k">المطلوب</span><span class="v">متابعة يومية إلزامية — أضف Note بآخر تحديث مع كل خطوة.</span></div>
-        <div class="st-row"><span class="k">تنقلها إلى</span><span class="v"><b>Resolved</b> عند الحل · <b>Open</b> إذا احتاجت قسمًا آخر · <b>Pending</b> إذا انقطع تواصل العميل.</span></div>
+        <div class="st-row"><span class="k">المطلوب</span><span class="v">متابعة يومية إلزامية — أضف Note بآخر تحديث مع كل خطوة. إذا كان الحل يحتاج قسمًا آخر، سجّل اسم القسم المسؤول في الـ Notes وتابع معه بانتظام حتى الحل، مع إبقاء التذكرة على حالة In Progress وإبقاء العميل على اطلاع.</span></div>
+        <div class="st-row"><span class="k">تنقلها إلى</span><span class="v"><b>Resolved</b> عند الحل · <b>Pending</b> إذا انقطع تواصل العميل.</span></div>
       </div>
     </div>
 
-    <div class="st-card">
-      <div class="st-head"><span class="status-badge open">Open</span> بانتظار قسم آخر</div>
-      <div class="st-body">
-        <div class="st-row"><span class="k">المطلوب</span><span class="v">سجّل اسم القسم المسؤول في الـ Notes، وتابع معه بانتظام حتى الحل — وأبقِ العميل على اطلاع.</span></div>
-        <div class="st-row"><span class="k">تنقلها إلى</span><span class="v"><b>In Progress</b> عند عودة الإجراء إليك · <b>Resolved</b> عند الحل.</span></div>
-      </div>
-    </div>
-
-    <div class="st-card">
+<div class="st-card">
       <div class="st-head"><span class="status-badge pending">Pending</span> بانتظار رد العميل</div>
       <div class="st-body">
         <div class="st-row"><span class="k">متى</span><span class="v">طوال محاولات التواصل الثلاث مع عميل لا يرد.</span></div>
@@ -586,7 +576,7 @@ figcaption { font-size: 12.5px; color: var(--muted); margin-top: 6px; text-align
     </div>
 
     <div class="bob-box">
-      <b>دورة الخميس – الأحد:</b> نهاية دوام يوم الخميس، كل التذاكر الموقوفة عند أقسام أخرى (Open) أو التي فُتحت في آخر لحظات الدوام تُحوَّل إلى Pending. نعود صباح الأحد ونستأنف العمل على كامل التذاكر الـ Pending من جديد.
+      <b>دورة الخميس – الأحد:</b> نهاية دوام يوم الخميس، كل التذاكر الموقوفة عند أقسام أخرى أو التي فُتحت في آخر لحظات الدوام تُحوَّل إلى Pending. نعود صباح الأحد ونستأنف العمل على كامل التذاكر الـ Pending من جديد.
     </div>
 
   </div>
